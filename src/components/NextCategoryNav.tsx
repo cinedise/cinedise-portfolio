@@ -1,5 +1,6 @@
 'use client';
 
+import CdnImg from '@/components/CdnImg';
 import Link from 'next/link';
 import { useEffect, useRef } from 'react';
 
@@ -103,7 +104,7 @@ export default function NextCategoryNav({
           <div className="tt-pn-subtitle anim-fadeinup">Explore More</div>
 
           <div className="tt-pn-image">
-            <img src={thumbnailUrl} alt={categoryName} />
+            <CdnImg src={thumbnailUrl} alt={categoryName} />
           </div>
         </div>
       </div>

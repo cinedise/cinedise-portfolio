@@ -22,7 +22,6 @@ export default function Home() {
       <div
         id="page-header"
         className="home-hero ph-full ph-bg-image ph-image-shadow ph-image-cover-5 ph-content-parallax"
-        style={{ height: '100vh' }}
       >
         <div className="page-header-inner tt-wrap" style={{ height: '100%' }}>
           <div className="ph-image">

@@ -1,7 +1,11 @@
+import CdnImg from '@/components/CdnImg';
 import { Fragment } from 'react';
 import Link from 'next/link';
 import { CATEGORY_GRID_ITEMS } from '@/constants/categories';
 import './ProjectGrid.css';
+
+// One column on phones, two from tablet width up
+const GRID_SIZES = '(max-width: 767px) 100vw, 50vw';
 
 export default function ProjectGrid() {
   return (
@@ -28,9 +32,14 @@ export default function ProjectGrid() {
                       <div className="pgi-image-holder">
                         <div className="pgi-image-inner anim-zoomin">
                           <figure className="pgi-image ttgr-height">
-                            <img src={primaryImage} alt={title} />
+                            <CdnImg src={primaryImage} alt={title} sizes={GRID_SIZES} />
                             {crossfadeImage && (
-                              <img className="pgi-image-crossfade" src={crossfadeImage} alt="" />
+                              <CdnImg
+                                className="pgi-image-crossfade"
+                                src={crossfadeImage}
+                                alt=""
+                                sizes={GRID_SIZES}
+                              />
                             )}
                           </figure>
                         </div>

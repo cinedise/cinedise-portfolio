@@ -1,5 +1,6 @@
 'use client';
 
+import CdnImg from '@/components/CdnImg';
 import NextCategoryNav from '@/components/NextCategoryNav';
 import { CDN_BASE } from '@/config/content';
 
@@ -14,7 +15,7 @@ export default function GraphicDesignContent() {
         <div className="page-header-inner tt-wrap">
           <div className="ph-image">
             <div className="ph-image-inner">
-              <img
+              <CdnImg
                 src={`${CDN_BASE}/category-thumbnails/category-8.jpg`}
                 alt="Graphic design by Cinedise Studio"
               />
@@ -68,7 +69,7 @@ export default function GraphicDesignContent() {
                           <div className="pgi-image-holder cover-opacity-2">
                             <div className="pgi-image-inner anim-zoomin">
                               <figure className="pgi-image ttgr-height">
-                                <img src={`${CDN_BASE}/graphic/bpf.png`} alt="BPF" />
+                                <CdnImg src={`${CDN_BASE}/graphic/bpf.png`} alt="BPF" />
                               </figure>
                             </div>
                           </div>
@@ -90,7 +91,7 @@ export default function GraphicDesignContent() {
                           <div className="pgi-image-holder cover-opacity-2">
                             <div className="pgi-image-inner anim-zoomin">
                               <figure className="pgi-image ttgr-height">
-                                <img
+                                <CdnImg
                                   src={`${CDN_BASE}/graphic/broken-brand.png`}
                                   alt="Broken Brand"
                                 />
@@ -115,7 +116,7 @@ export default function GraphicDesignContent() {
                           <div className="pgi-image-holder cover-opacity-2">
                             <div className="pgi-image-inner anim-zoomin">
                               <figure className="pgi-image ttgr-height">
-                                <img src={`${CDN_BASE}/graphic/caminus.png`} alt="Caminus" />
+                                <CdnImg src={`${CDN_BASE}/graphic/caminus.png`} alt="Caminus" />
                               </figure>
                             </div>
                           </div>
@@ -137,7 +138,7 @@ export default function GraphicDesignContent() {
                           <div className="pgi-image-holder cover-opacity-2">
                             <div className="pgi-image-inner anim-zoomin">
                               <figure className="pgi-image ttgr-height">
-                                <img
+                                <CdnImg
                                   src={`${CDN_BASE}/graphic/cinedise-live-2.png`}
                                   alt="Cinedise Live 2"
                                 />
@@ -162,7 +163,7 @@ export default function GraphicDesignContent() {
                           <div className="pgi-image-holder cover-opacity-2">
                             <div className="pgi-image-inner anim-zoomin">
                               <figure className="pgi-image ttgr-height">
-                                <img
+                                <CdnImg
                                   src={`${CDN_BASE}/graphic/cinedise-live.png`}
                                   alt="Cinedise Live"
                                 />
@@ -187,7 +188,10 @@ export default function GraphicDesignContent() {
                           <div className="pgi-image-holder cover-opacity-2">
                             <div className="pgi-image-inner anim-zoomin">
                               <figure className="pgi-image ttgr-height">
-                                <img src={`${CDN_BASE}/graphic/infatuated.png`} alt="Infatuated" />
+                                <CdnImg
+                                  src={`${CDN_BASE}/graphic/infatuated.png`}
+                                  alt="Infatuated"
+                                />
                               </figure>
                             </div>
                           </div>
@@ -209,7 +213,7 @@ export default function GraphicDesignContent() {
                           <div className="pgi-image-holder cover-opacity-2">
                             <div className="pgi-image-inner anim-zoomin">
                               <figure className="pgi-image ttgr-height">
-                                <img src={`${CDN_BASE}/graphic/interlude.jpg`} alt="Interlude" />
+                                <CdnImg src={`${CDN_BASE}/graphic/interlude.jpg`} alt="Interlude" />
                               </figure>
                             </div>
                           </div>
@@ -231,7 +235,10 @@ export default function GraphicDesignContent() {
                           <div className="pgi-image-holder cover-opacity-2">
                             <div className="pgi-image-inner anim-zoomin">
                               <figure className="pgi-image ttgr-height">
-                                <img src={`${CDN_BASE}/graphic/paper-cuts.png`} alt="Paper Cuts" />
+                                <CdnImg
+                                  src={`${CDN_BASE}/graphic/paper-cuts.png`}
+                                  alt="Paper Cuts"
+                                />
                               </figure>
                             </div>
                           </div>
@@ -253,7 +260,7 @@ export default function GraphicDesignContent() {
                           <div className="pgi-image-holder cover-opacity-2">
                             <div className="pgi-image-inner anim-zoomin">
                               <figure className="pgi-image ttgr-height">
-                                <img
+                                <CdnImg
                                   src={`${CDN_BASE}/graphic/saras-mercer.jpg`}
                                   alt="Saras Mercer"
                                 />
@@ -278,7 +285,10 @@ export default function GraphicDesignContent() {
                           <div className="pgi-image-holder cover-opacity-2">
                             <div className="pgi-image-inner anim-zoomin">
                               <figure className="pgi-image ttgr-height">
-                                <img src={`${CDN_BASE}/graphic/send-noods.png`} alt="Send Noods" />
+                                <CdnImg
+                                  src={`${CDN_BASE}/graphic/send-noods.png`}
+                                  alt="Send Noods"
+                                />
                               </figure>
                             </div>
                           </div>
@@ -300,7 +310,7 @@ export default function GraphicDesignContent() {
                           <div className="pgi-image-holder cover-opacity-2">
                             <div className="pgi-image-inner anim-zoomin">
                               <figure className="pgi-image ttgr-height">
-                                <img src={`${CDN_BASE}/graphic/synx.png`} alt="Synx" />
+                                <CdnImg src={`${CDN_BASE}/graphic/synx.png`} alt="Synx" />
                               </figure>
                             </div>
                           </div>
@@ -322,7 +332,7 @@ export default function GraphicDesignContent() {
                           <div className="pgi-image-holder cover-opacity-2">
                             <div className="pgi-image-inner anim-zoomin">
                               <figure className="pgi-image ttgr-height">
-                                <img
+                                <CdnImg
                                   src={`${CDN_BASE}/graphic/unequals-red.png`}
                                   alt="Unequals Red"
                                 />

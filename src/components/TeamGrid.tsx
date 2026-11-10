@@ -1,5 +1,6 @@
 'use client';
 
+import CdnImg from '@/components/CdnImg';
 import { useState } from 'react';
 import './TeamGrid.css';
 import { team as teamMembers } from '@/config/content';
@@ -20,7 +21,12 @@ export default function TeamGrid() {
         {teamMembers.map((member, index) => (
           <div key={index} className="team-member" onClick={() => handleMemberClick(member)}>
             <div className="team-image-wrap">
-              <img src={member.imageUrl} alt={member.name} className="team-image" />
+              <CdnImg
+                src={member.imageUrl}
+                alt={member.name}
+                className="team-image"
+                sizes="(max-width: 768px) 50vw, 25vw"
+              />
             </div>
             <div className="team-info">
               <h3 className="team-name">{member.name}</h3>

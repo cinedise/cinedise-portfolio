@@ -171,19 +171,20 @@
     top: 74px;
     right: 3.5%;
     left: 3.5%;
-    height: 42px;
+    height: 46px;
     transform: none;
   }
 
   #tt-header .header-nav-list {
     justify-content: space-between;
     gap: 2.1px;
-    padding: 0 4.2px;
+    padding: 0 4px;
   }
 
+  /* Tall enough to tap comfortably with a thumb */
   #tt-header .header-nav-link {
     gap: 6.3px;
-    height: 31.5px;
+    height: 38px;
     padding: 0 12.6px;
     font-size: 13.65px;
   }

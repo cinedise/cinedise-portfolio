@@ -1,5 +1,6 @@
 'use client';
 
+import CdnImg from '@/components/CdnImg';
 import Link from 'next/link';
 import type { Project } from '@/types/project';
 import NextCategoryNav from '@/components/NextCategoryNav';
@@ -22,7 +23,7 @@ export default function EventsContent({ projects }: Props) {
         <div className="page-header-inner tt-wrap">
           <div className="ph-image">
             <div className="ph-image-inner">
-              <img
+              <CdnImg
                 src={`${CDN_BASE}/events/header.jpg`}
                 alt="Event videography by Cinedise Studio"
               />
@@ -78,7 +79,7 @@ export default function EventsContent({ projects }: Props) {
                             <div className="pgi-image-holder cover-opacity-2">
                               <div className="pgi-image-inner anim-zoomin">
                                 <figure className="pgi-image ttgr-height">
-                                  <img src={project.headerImage} alt={project.title} />
+                                  <CdnImg src={project.headerImage} alt={project.title} />
                                 </figure>
                               </div>
                             </div>

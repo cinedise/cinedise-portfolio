@@ -1,5 +1,6 @@
 'use client';
 
+import CdnImg from '@/components/CdnImg';
 import Link from 'next/link';
 import type { Project } from '@/types/project';
 import { useEffect, useRef } from 'react';
@@ -213,7 +214,7 @@ export default function VfxContent({ projects }: Props) {
                           <source src={previewVideo} type="video/mp4" />
                         </video>
                       ) : (
-                        <img
+                        <CdnImg
                           className="tt-pci-image swiper-lazy"
                           src={project.headerImage}
                           data-src={project.headerImage}

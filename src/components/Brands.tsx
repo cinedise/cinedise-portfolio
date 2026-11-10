@@ -1,3 +1,4 @@
+import CdnImg from '@/components/CdnImg';
 import Link from 'next/link';
 import { brands } from '@/config/content';
 
@@ -19,7 +20,7 @@ export default function Brands() {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                <img src={brand.logoUrl} alt={brand.name} />
+                <CdnImg src={brand.logoUrl} alt={brand.name} />
               </a>
             </li>
           ))}

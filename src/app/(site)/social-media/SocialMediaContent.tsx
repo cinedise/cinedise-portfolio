@@ -1,5 +1,6 @@
 'use client';
 
+import CdnImg from '@/components/CdnImg';
 import Link from 'next/link';
 import type { Project } from '@/types/project';
 import NextCategoryNav from '@/components/NextCategoryNav';
@@ -22,7 +23,7 @@ export default function SocialMediaContent({ projects }: Props) {
         <div className="page-header-inner tt-wrap">
           <div className="ph-image">
             <div className="ph-image-inner">
-              <img
+              <CdnImg
                 src={`${CDN_BASE}/social-media/header.jpg`}
                 alt="Social media video content by Cinedise Studio"
               />
@@ -81,7 +82,7 @@ export default function SocialMediaContent({ projects }: Props) {
                         <source src={project.galleryImages[0]} type="video/mp4" />
                       </video>
                     ) : (
-                      <img
+                      <CdnImg
                         src={project.headerImage || project.galleryImages[0]}
                         alt={project.title}
                       />

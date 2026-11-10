@@ -1,5 +1,6 @@
 'use client';
 
+import CdnImg from '@/components/CdnImg';
 import Link from 'next/link';
 import type { Project } from '@/types/project';
 import NextCategoryNav from '@/components/NextCategoryNav';
@@ -22,7 +23,7 @@ export default function CommercialsContent({ projects }: Props) {
         <div className="page-header-inner tt-wrap">
           <div className="ph-image">
             <div className="ph-image-inner">
-              <img
+              <CdnImg
                 src={`${CDN_BASE}/commercials/header.png`}
                 alt="Commercial video production by Cinedise Studio"
               />
@@ -72,7 +73,7 @@ export default function CommercialsContent({ projects }: Props) {
                       >
                         <div className="pli-image-holder">
                           <figure className="pli-image">
-                            <img
+                            <CdnImg
                               className="anim-image-parallax tt-lazy"
                               src={project.headerImage}
                               data-src={project.headerImage}

@@ -3,6 +3,15 @@
  * in the frame. These positions stop `object-fit: cover` from slicing through it.
  */
 
+/*
+ * Fill the screen. Phone browsers count their hidden toolbars in 100vh, which pushes the bottom
+ * of the hero (and the wordmark) under the toolbar, so use the visible height where supported.
+ */
+#page-header.home-hero {
+  height: 100vh;
+  height: 100svh;
+}
+
 /* Square or wider: anchor to the corner holding the wordmark, so all of it stays in frame */
 #page-header.home-hero .ph-video {
   object-position: 100% 100%;

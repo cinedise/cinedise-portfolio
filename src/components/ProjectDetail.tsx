@@ -1,5 +1,6 @@
 'use client';
 
+import CdnImg from '@/components/CdnImg';
 import React, { useState, useEffect, useRef } from 'react';
 import Link from 'next/link';
 import type { Project } from '@/types/project';
@@ -123,7 +124,7 @@ export default function ProjectDetail({ project }: ProjectDetailProps) {
         <div className="page-header-inner tt-wrap">
           <div className="ph-image">
             <div className="ph-image-inner">
-              <img src={project.headerImage} alt={`${project.title} by Cinedise Studio`} />
+              <CdnImg src={project.headerImage} alt={`${project.title} by Cinedise Studio`} />
             </div>
           </div>
 
@@ -401,7 +402,7 @@ export default function ProjectDetail({ project }: ProjectDetailProps) {
                                         <source src={image} type="video/mp4" />
                                       </video>
                                     ) : (
-                                      <img
+                                      <CdnImg
                                         src={image}
                                         alt={`${project.title}, still ${index + 1}`}
                                       />
@@ -432,7 +433,7 @@ export default function ProjectDetail({ project }: ProjectDetailProps) {
                 </Link>
                 <div className="tt-pn-subtitle anim-fadeinup">Explore More</div>
                 <div className="tt-pn-image">
-                  <img src={project.nextProject.thumbnail} alt={project.nextProject.title} />
+                  <CdnImg src={project.nextProject.thumbnail} alt={project.nextProject.title} />
                 </div>
               </div>
             </div>

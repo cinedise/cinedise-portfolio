@@ -1,5 +1,6 @@
 'use client';
 
+import CdnImg from '@/components/CdnImg';
 import BodyClassToggler from '@/components/BodyClassToggler';
 import ShareOverlay from '@/components/ShareOverlay';
 import Link from 'next/link';
@@ -104,7 +105,7 @@ export default function FilmsContent() {
                     {['batch-1.png', 'batch-2.png', 'batch-3.png'].map((img, i) => (
                       <div key={i} className="tt-grid-item isotope-item">
                         <div className="ttgr-item-inner">
-                          <img
+                          <CdnImg
                             src={`${CDN_BASE}/films/${img}`}
                             alt={`The Unequals, still ${i + 1}`}
                             className="anim-image-parallax"
@@ -123,7 +124,7 @@ export default function FilmsContent() {
           <div className="tt-section-inner">
             <div className="tt-image tti-fixed-height">
               <figure>
-                <img
+                <CdnImg
                   className="anim-image-parallax"
                   src={`${CDN_BASE}/films/parallax.png`}
                   alt="The Unequals, a short film by Cinedise Studio"
@@ -170,7 +171,7 @@ export default function FilmsContent() {
                           <div className="tt-gallery-item-inner">
                             <div className="tt-gallery-image-wrap anim-zoomin">
                               <figure className="tt-gallery-image ttgr-height">
-                                <img
+                                <CdnImg
                                   src={`${CDN_BASE}/films/${img}`}
                                   alt={`The Unequals poster ${i + 1}`}
                                 />
