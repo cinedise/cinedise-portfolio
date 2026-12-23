@@ -1,7 +1,9 @@
 # Moves media that Keystatic commits into public/assets/projects/{header,gallery}
-# to the CDN bucket (s3://cdn.cinedise.studio/public/projects/...), checks the CDN
+# to the Cloudflare R2 bucket (r2://cinedise-media/projects/...), checks the CDN
 # serves it, then removes it from the repo. The site loads these files from the
-# CDN (see uploadUrl in src/data/projects.ts). AWS access: infra/github-media-sync-role.yaml
+# CDN (see uploadUrl in src/data/projects.ts).
+# R2 access: repository secrets R2_ACCESS_KEY_ID and R2_SECRET_ACCESS_KEY
+# (an R2 API token with Object Read & Write on the cinedise-media bucket only).
 name: Sync media to CDN
 
 on:
@@ -13,17 +15,15 @@ on:
 
 permissions:
   contents: write
-  id-token: write
 
 concurrency:
   group: sync-media
   cancel-in-progress: false
 
 env:
-  AWS_REGION: eu-north-1
-  AWS_ROLE_ARN: arn:aws:iam::707398311505:role/cinedise-github-media-sync
-  BUCKET: cdn.cinedise.studio
-  CDN_BASE: https://d2sujfb6uz40q4.cloudfront.net
+  R2_ENDPOINT: https://52f21b210947ce777e7f0f69af219599.r2.cloudflarestorage.com
+  BUCKET: cinedise-media
+  CDN_BASE: https://media.cinedise.com
 
 jobs:
   sync:
@@ -38,19 +38,18 @@ jobs:
           echo "count=$(wc -l < media.txt)" >> "$GITHUB_OUTPUT"
           cat media.txt
 
-      - name: Configure AWS credentials
+      - name: Upload to R2
         if: steps.find.outputs.count != '0'
-        uses: aws-actions/configure-aws-credentials@v4
-        with:
-          role-to-assume: ${{ env.AWS_ROLE_ARN }}
-          aws-region: ${{ env.AWS_REGION }}
-
-      - name: Upload to S3
-        if: steps.find.outputs.count != '0'
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+          AWS_REQUEST_CHECKSUM_CALCULATION: when_required
+          AWS_RESPONSE_CHECKSUM_VALIDATION: when_required
         run: |
           while IFS= read -r f; do
             rel="${f#public/assets/}"            # projects/header/x.jpg
-            aws s3 cp "$f" "s3://$BUCKET/public/$rel" --cache-control 'public, max-age=86400' --only-show-errors
+            aws s3 cp "$f" "s3://$BUCKET/$rel" --endpoint-url "$R2_ENDPOINT" --cache-control 'public, max-age=86400' --only-show-errors
             echo "uploaded $rel"
           done < media.txt
 

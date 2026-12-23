@@ -7,7 +7,7 @@ const nextConfig: NextConfig = {
     remotePatterns: [
       {
         protocol: 'https',
-        hostname: 'd2sujfb6uz40q4.cloudfront.net',
+        hostname: 'media.cinedise.com',
         pathname: '/**',
       },
     ],
