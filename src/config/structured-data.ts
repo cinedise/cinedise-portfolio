@@ -108,12 +108,7 @@ export function projectSchema(project: Project) {
   const category = CATEGORY_PAGES[project.category];
   const graph: object[] = [];
 
-  graph.push(
-    breadcrumbSchema([
-      ...(category ? [category] : []),
-      { name: project.title, path },
-    ])
-  );
+  graph.push(breadcrumbSchema([...(category ? [category] : []), { name: project.title, path }]));
 
   const work: Record<string, unknown> = {
     '@type': 'CreativeWork',
@@ -156,9 +151,20 @@ function videoSchema(project: Project, pageUrl: string): Record<string, unknown>
     publisher: { '@id': ORG_ID },
   };
 
+  const source = projectVideoSource(project);
+  if (!source) return null;
+  return { ...base, ...source };
+}
+
+/**
+ * Where a project's main video lives: a YouTube or Drive player (embedUrl) or a video
+ * file (contentUrl). Shared by the structured data and the video sitemap.
+ */
+export function projectVideoSource(
+  project: Project
+): { embedUrl?: string; contentUrl?: string; url?: string } | null {
   if (project.videoYoutubeId) {
     return {
-      ...base,
       embedUrl: `https://www.youtube.com/embed/${project.videoYoutubeId}`,
       url: `https://www.youtube.com/watch?v=${project.videoYoutubeId}`,
     };
@@ -166,6 +172,10 @@ function videoSchema(project: Project, pageUrl: string): Record<string, unknown>
 
   const src = project.videoEmbedUrl;
   if (!src) return null;
-  if (/\.(mp4|webm|mov)(\?|$)/i.test(src)) return { ...base, contentUrl: src };
-  return { ...base, embedUrl: src };
+  if (isVideoFile(src)) return { contentUrl: src };
+  return { embedUrl: src };
+}
+
+export function isVideoFile(url: string): boolean {
+  return /\.(mp4|webm|mov)(\?|$)/i.test(url);
 }

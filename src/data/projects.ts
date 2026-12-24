@@ -101,6 +101,15 @@ export async function getProjectsByCategory(category: Project['category']): Prom
 }
 
 /**
+ * Get every project, e.g. for the sitemap
+ */
+export async function getAllProjects(): Promise<Project[]> {
+  const slugs = await getAllProjectSlugs();
+  const projects = await Promise.all(slugs.map((slug) => getProjectBySlug(slug)));
+  return projects.filter((p): p is Project => Boolean(p));
+}
+
+/**
  * Get all unique categories from projects
  * @returns Array of unique category names
  */
