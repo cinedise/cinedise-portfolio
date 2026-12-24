@@ -25,8 +25,8 @@ function resolveImage(
   const val = img as any;
   if (val.discriminant === 'url') return val.value || '';
   if (val.discriminant === 'upload') {
-     if (!val.value) return '';
-     return uploadUrl(val.value, type);
+    if (!val.value) return '';
+    return uploadUrl(val.value, type);
   }
   return '';
 }
@@ -82,9 +82,9 @@ export async function getAllProjectSlugs(): Promise<string[]> {
  */
 export async function getProjectsByCategory(category: Project['category']): Promise<Project[]> {
   const allProjects = await reader.collections.projects.all();
-  
+
   const filtered = allProjects.filter((entry) => entry.entry.category === category);
-  
+
   // Map to Project type (we only need basic info for lists usually, but we'll map fully)
   return filtered.map((item) => ({
     slug: item.slug,
