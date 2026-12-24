@@ -6,6 +6,10 @@ import { pageMetadata } from '@/config/seo';
 import JsonLd from '@/components/JsonLd';
 import { projectSchema } from '@/config/structured-data';
 
+// Every project is built ahead of time from the content files, so any other slug is a 404.
+// This sends unknown slugs to the prerendered app/not-found page.
+export const dynamicParams = false;
+
 export async function generateStaticParams() {
   const slugs = await getAllProjectSlugs();
   return slugs.map((slug) => ({ slug }));
