@@ -1,4 +1,4 @@
-import { siteConfig } from '@/config/site';
+import { siteConfig, formattedAddress, mapsUrl } from '@/config/site';
 import './Footer.css';
 
 export default function Footer() {
@@ -14,6 +14,13 @@ export default function Footer() {
             </li>
           ))}
         </ul>
+
+        <address className="site-footer-address">
+          {siteConfig.company.name},{' '}
+          <a href={mapsUrl} target="_blank" rel="noopener noreferrer" className="tt-link">
+            {formattedAddress}
+          </a>
+        </address>
 
         <div className="tt-copyright">
           © Copyright -{' '}

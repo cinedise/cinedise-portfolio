@@ -46,3 +46,13 @@ export const siteConfig = {
     },
   },
 } as const;
+
+const { streetAddress, addressLocality, addressRegion, postalCode } = siteConfig.address;
+
+/** The studio address as one line, e.g. for the footer and contact page. */
+export const formattedAddress = `${streetAddress}, ${addressLocality}, ${addressRegion} ${postalCode}`;
+
+/** Google Maps search link for the studio address. */
+export const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
+  `${siteConfig.company.name}, ${formattedAddress}`
+)}`;

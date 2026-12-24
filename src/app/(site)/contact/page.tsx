@@ -3,7 +3,7 @@ import { pageMetadata } from '@/config/seo';
 import JsonLd from '@/components/JsonLd';
 import { categoryBreadcrumbSchema } from '@/config/structured-data';
 import ContactForm from '@/components/ContactForm';
-import { siteConfig } from '@/config/site';
+import { siteConfig, formattedAddress, mapsUrl } from '@/config/site';
 
 export const metadata: Metadata = pageMetadata({
   title: 'Contact Cinedise Studio | Video Production Studio in Mumbai',
@@ -47,6 +47,16 @@ export default function Contact() {
                   <a href={`mailto:${siteConfig.contact.email}`} className="tt-link">
                     {siteConfig.contact.email}
                   </a>
+                </li>
+                <li className="anim-fadeinup">
+                  <span className="tt-ci-icon">
+                    <i className="fas fa-map-marker-alt"></i>
+                  </span>
+                  <address style={{ display: 'inline', fontStyle: 'normal' }}>
+                    <a href={mapsUrl} target="_blank" rel="noopener noreferrer" className="tt-link">
+                      {formattedAddress}
+                    </a>
+                  </address>
                 </li>
                 <li className="anim-fadeinup">
                   <h6 className="no-margin-bottom margin-top-40">Follow:</h6>

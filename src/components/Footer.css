@@ -42,6 +42,13 @@
   outline-offset: 1px;
 }
 
+#tt-footer .site-footer-address {
+  margin: 0;
+  font-style: normal;
+  font-size: 14px;
+  color: #aaa;
+}
+
 @media (prefers-reduced-motion: reduce) {
   #tt-footer .site-footer-social a {
     transition: none;
