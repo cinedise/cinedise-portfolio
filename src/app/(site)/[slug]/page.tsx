@@ -3,6 +3,8 @@ import { notFound } from 'next/navigation';
 import { getAllProjectSlugs, getProjectBySlug } from '@/data/projects';
 import ProjectDetail from '@/components/ProjectDetail';
 import { pageMetadata } from '@/config/seo';
+import JsonLd from '@/components/JsonLd';
+import { projectSchema } from '@/config/structured-data';
 
 export async function generateStaticParams() {
   const slugs = await getAllProjectSlugs();
@@ -39,5 +41,10 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
     notFound();
   }
 
-  return <ProjectDetail project={project} />;
+  return (
+    <>
+      <JsonLd data={projectSchema(project)} />
+      <ProjectDetail project={project} />
+    </>
+  );
 }

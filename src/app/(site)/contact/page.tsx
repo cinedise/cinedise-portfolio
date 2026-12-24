@@ -1,5 +1,7 @@
 import type { Metadata } from 'next';
 import { pageMetadata } from '@/config/seo';
+import JsonLd from '@/components/JsonLd';
+import { categoryBreadcrumbSchema } from '@/config/structured-data';
 import ContactForm from '@/components/ContactForm';
 import { siteConfig } from '@/config/site';
 
@@ -13,6 +15,7 @@ export const metadata: Metadata = pageMetadata({
 export default function Contact() {
   return (
     <div id="work">
+      <JsonLd data={categoryBreadcrumbSchema('Contact', '/contact')} />
       {/* Contact Section */}
       <div className="tt-section">
         <div className="tt-section-inner tt-wrap padding-top-150">

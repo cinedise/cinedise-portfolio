@@ -9,6 +9,17 @@ export const siteConfig = {
     url: 'https://cinedise.com',
     tagline: 'Crafting Visual Stories',
   },
+  /**
+   * Used in the LocalBusiness structured data. Keep it identical to the Google
+   * Business Profile address.
+   */
+  address: {
+    streetAddress: 'Indiabulls Greens, Kon',
+    postalCode: '410221',
+    addressLocality: 'Panvel',
+    addressRegion: 'Maharashtra',
+    addressCountry: 'IN',
+  },
   contact: {
     email: 'hello@cinedise.com',
     phones: [

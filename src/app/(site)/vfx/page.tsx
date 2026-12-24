@@ -1,5 +1,7 @@
 import type { Metadata } from 'next';
 import { pageMetadata } from '@/config/seo';
+import JsonLd from '@/components/JsonLd';
+import { categoryBreadcrumbSchema } from '@/config/structured-data';
 import { getProjectsByCategory } from '@/data/projects';
 import VfxContent from './VfxContent';
 import { CDN_BASE } from '@/config/content';
@@ -14,5 +16,10 @@ export const metadata: Metadata = pageMetadata({
 
 export default async function VfxPage() {
   const projects = await getProjectsByCategory('VFX');
-  return <VfxContent projects={projects} />;
+  return (
+    <>
+      <JsonLd data={categoryBreadcrumbSchema('VFX', '/vfx')} />
+      <VfxContent projects={projects} />
+    </>
+  );
 }

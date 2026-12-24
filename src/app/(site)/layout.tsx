@@ -3,10 +3,14 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import PageTransition from '@/components/PageTransition';
 import Script from 'next/script';
+import JsonLd from '@/components/JsonLd';
+import { organizationSchema } from '@/config/structured-data';
 
 export default function SiteLayout({ children }: { children: React.ReactNode }) {
   return (
     <main id="body-inner">
+      <JsonLd data={organizationSchema()} />
+
       {/* Page transition */}
       <div id="page-transition">
         <div className="ptr-overlay"></div>

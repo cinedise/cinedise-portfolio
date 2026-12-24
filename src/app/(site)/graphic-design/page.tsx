@@ -1,5 +1,7 @@
 import type { Metadata } from 'next';
 import { pageMetadata } from '@/config/seo';
+import JsonLd from '@/components/JsonLd';
+import { categoryBreadcrumbSchema } from '@/config/structured-data';
 import GraphicDesignContent from './GraphicDesignContent';
 import { CDN_BASE } from '@/config/content';
 
@@ -12,5 +14,10 @@ export const metadata: Metadata = pageMetadata({
 });
 
 export default function GraphicDesignPage() {
-  return <GraphicDesignContent />;
+  return (
+    <>
+      <JsonLd data={categoryBreadcrumbSchema('Graphic Design', '/graphic-design')} />
+      <GraphicDesignContent />
+    </>
+  );
 }

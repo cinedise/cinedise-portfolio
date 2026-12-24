@@ -1,5 +1,7 @@
 import type { Metadata } from 'next';
 import { pageMetadata } from '@/config/seo';
+import JsonLd from '@/components/JsonLd';
+import { categoryBreadcrumbSchema } from '@/config/structured-data';
 import FilmsContent from './FilmsContent';
 import { CDN_BASE } from '@/config/content';
 
@@ -12,5 +14,10 @@ export const metadata: Metadata = pageMetadata({
 });
 
 export default function FilmsPage() {
-  return <FilmsContent />;
+  return (
+    <>
+      <JsonLd data={categoryBreadcrumbSchema('Films', '/films')} />
+      <FilmsContent />
+    </>
+  );
 }

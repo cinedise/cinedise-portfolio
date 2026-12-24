@@ -1,5 +1,7 @@
 import type { Metadata } from 'next';
 import { pageMetadata } from '@/config/seo';
+import JsonLd from '@/components/JsonLd';
+import { categoryBreadcrumbSchema } from '@/config/structured-data';
 import { getProjectsByCategory } from '@/data/projects';
 import SocialMediaContent from './SocialMediaContent';
 import { CDN_BASE } from '@/config/content';
@@ -14,5 +16,10 @@ export const metadata: Metadata = pageMetadata({
 
 export default async function SocialMediaPage() {
   const projects = await getProjectsByCategory('Social Media');
-  return <SocialMediaContent projects={projects} />;
+  return (
+    <>
+      <JsonLd data={categoryBreadcrumbSchema('Social Media', '/social-media')} />
+      <SocialMediaContent projects={projects} />
+    </>
+  );
 }
