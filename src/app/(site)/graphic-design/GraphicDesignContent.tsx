@@ -68,7 +68,10 @@ export default function GraphicDesignContent() {
                           <div className="pgi-image-holder cover-opacity-2">
                             <div className="pgi-image-inner anim-zoomin">
                               <figure className="pgi-image ttgr-height">
-                                <img src={`${CDN_BASE}/graphic/bpf.png`} alt="BPF" />
+                                <img
+                                  src={`${CDN_BASE}/graphic/bpf.png`}
+                                  alt="BPF logo in pink pixel lettering on black"
+                                />
                               </figure>
                             </div>
                           </div>
@@ -92,7 +95,7 @@ export default function GraphicDesignContent() {
                               <figure className="pgi-image ttgr-height">
                                 <img
                                   src={`${CDN_BASE}/graphic/broken-brand.png`}
-                                  alt="Broken Brand"
+                                  alt="Broken Brand abstract artwork of swirling blue liquid"
                                 />
                               </figure>
                             </div>
@@ -115,7 +118,10 @@ export default function GraphicDesignContent() {
                           <div className="pgi-image-holder cover-opacity-2">
                             <div className="pgi-image-inner anim-zoomin">
                               <figure className="pgi-image ttgr-height">
-                                <img src={`${CDN_BASE}/graphic/caminus.png`} alt="Caminus" />
+                                <img
+                                  src={`${CDN_BASE}/graphic/caminus.png`}
+                                  alt="Aminova Caminus photography exhibition poster with a white sci-fi interface layout"
+                                />
                               </figure>
                             </div>
                           </div>
@@ -139,7 +145,7 @@ export default function GraphicDesignContent() {
                               <figure className="pgi-image ttgr-height">
                                 <img
                                   src={`${CDN_BASE}/graphic/cinedise-live-2.png`}
-                                  alt="Cinedise Live 2"
+                                  alt="Cinedise launch poster, a black and white collage reading Hello there, we are live"
                                 />
                               </figure>
                             </div>
@@ -164,7 +170,7 @@ export default function GraphicDesignContent() {
                               <figure className="pgi-image ttgr-height">
                                 <img
                                   src={`${CDN_BASE}/graphic/cinedise-live.png`}
-                                  alt="Cinedise Live"
+                                  alt="Cinedise we are live launch post with a glowing orange sunrise"
                                 />
                               </figure>
                             </div>
@@ -187,7 +193,10 @@ export default function GraphicDesignContent() {
                           <div className="pgi-image-holder cover-opacity-2">
                             <div className="pgi-image-inner anim-zoomin">
                               <figure className="pgi-image ttgr-height">
-                                <img src={`${CDN_BASE}/graphic/infatuated.png`} alt="Infatuated" />
+                                <img
+                                  src={`${CDN_BASE}/graphic/infatuated.png`}
+                                  alt="Infatuated, an anime-style illustration of a couple embracing on a pink background"
+                                />
                               </figure>
                             </div>
                           </div>
@@ -209,7 +218,10 @@ export default function GraphicDesignContent() {
                           <div className="pgi-image-holder cover-opacity-2">
                             <div className="pgi-image-inner anim-zoomin">
                               <figure className="pgi-image ttgr-height">
-                                <img src={`${CDN_BASE}/graphic/interlude.jpg`} alt="Interlude" />
+                                <img
+                                  src={`${CDN_BASE}/graphic/interlude.jpg`}
+                                  alt="Interlude, magenta planets and light beams in a purple space scene"
+                                />
                               </figure>
                             </div>
                           </div>
@@ -231,7 +243,10 @@ export default function GraphicDesignContent() {
                           <div className="pgi-image-holder cover-opacity-2">
                             <div className="pgi-image-inner anim-zoomin">
                               <figure className="pgi-image ttgr-height">
-                                <img src={`${CDN_BASE}/graphic/paper-cuts.png`} alt="Paper Cuts" />
+                                <img
+                                  src={`${CDN_BASE}/graphic/paper-cuts.png`}
+                                  alt="Paper Cuts, a red, black and white paper collage of a falling figure"
+                                />
                               </figure>
                             </div>
                           </div>
@@ -255,7 +270,7 @@ export default function GraphicDesignContent() {
                               <figure className="pgi-image ttgr-height">
                                 <img
                                   src={`${CDN_BASE}/graphic/saras-mercer.jpg`}
-                                  alt="Saras Mercer"
+                                  alt="Mercer x Saras poster of two men posing against black and gold paint splatter"
                                 />
                               </figure>
                             </div>
@@ -278,7 +293,10 @@ export default function GraphicDesignContent() {
                           <div className="pgi-image-holder cover-opacity-2">
                             <div className="pgi-image-inner anim-zoomin">
                               <figure className="pgi-image ttgr-height">
-                                <img src={`${CDN_BASE}/graphic/send-noods.png`} alt="Send Noods" />
+                                <img
+                                  src={`${CDN_BASE}/graphic/send-noods.png`}
+                                  alt="Send Noods logo, a ramen bowl with noodles and chopsticks"
+                                />
                               </figure>
                             </div>
                           </div>
@@ -300,7 +318,10 @@ export default function GraphicDesignContent() {
                           <div className="pgi-image-holder cover-opacity-2">
                             <div className="pgi-image-inner anim-zoomin">
                               <figure className="pgi-image ttgr-height">
-                                <img src={`${CDN_BASE}/graphic/synx.png`} alt="Synx" />
+                                <img
+                                  src={`${CDN_BASE}/graphic/synx.png`}
+                                  alt="Synx logo in glitchy blue and red lettering on black"
+                                />
                               </figure>
                             </div>
                           </div>
@@ -324,7 +345,7 @@ export default function GraphicDesignContent() {
                               <figure className="pgi-image ttgr-height">
                                 <img
                                   src={`${CDN_BASE}/graphic/unequals-red.png`}
-                                  alt="Unequals Red"
+                                  alt="The Unequals short film poster in red, premiering 10 December at Amity University Mumbai"
                                 />
                               </figure>
                             </div>
